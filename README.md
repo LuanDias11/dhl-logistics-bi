@@ -57,9 +57,9 @@ Entre os elementos contemplados no relatório:
 - A comparação entre recebimento e expedição considera os registros disponíveis nas respectivas tabelas.
 - Indicadores que dependem de saldo médio de estoque ou de atributos não presentes na fonte não podem ser calculados diretamente com precisão.
 
-## Arquivo
+## Arquivo Power BI
 
-O arquivo Power BI (.pbix) está disponível neste repositório em `dashboard/DHL_Logistics_BI.pbix`.
+O arquivo fonte atualizado ainda precisa ser enviado para a pasta `dashboard/` deste repositório com o nome `DHL_Logistics_BI.pbix`. A planilha Excel original foi mantida fora do repositório.
 
 ---
 
